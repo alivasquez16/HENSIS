@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómic</title>
+    <link rel="stylesheet" href="./styles/navbar.css">
+    <link rel="stylesheet" href="./styles/comic.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+
+    <header class="header-contenedor">
+        <nav class="navbar-capsula">
+            <div class="logo-circular">
+                <a href="index.html">
+                    <img src="./public/Buho-logo.png" alt="Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="nosotros.html">Quiénes Somos</a></li>
+                <li><a href="marca.html">Nuestra Marca</a></li>
+                <li><a href="comic.html">Comic</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                
+            </ul>
+            <div class="nav-actions">
+                <button id="btn-sugerencias" class="btn-accion btn-blanco"
+                    onclick="abrirModalSugerencias(event)">Sugerencias</button>
+            </div>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <section id="seccion-comic" class="comic-universe-section">
+        <div class="comic-intro-container">
+            <span class="comic-badge-pulse">NUEVA NARRATIVA INTERACTIVA</span>
+            <h2 class="comic-main-title">SALDO NEGATIVO</h2>
+            <div class="comic-pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">🎁</div>
+                    <h3>Intención</h3>
+                    <p>Saldo Negativo nace como una denuncia visual a los sistemas que deshumanizan. Queremos generar
+                        conciencia sobre el valor real de existir más allá de la utilidad.</p>
+                </div>
+                <div class="pillar-card">
+                    <div class="pillar-icon">🧐</div>
+                    <h3>Storyline</h3>
+                    <p>En una sociedad que pone precio a la existencia, Zaya, una joven sin valor oficial, se une a Mylo
+                        e Inara para hackear el sistema y desatar la rebelión.</p>
+                </div>
+                <div class="pillar-card high-impact">
+                    <div class="pillar-icon">😎</div>
+                    <h3>¿Qué lo hace diferente?</h3>
+                    <ul class="diferenciadores-list">
+                        <li><span>•</span> Disponible en formato digital con elementos interactivos.</li>
+                        <li><span>•</span> Incluye audios y decisiones del lector.</li>
+                        <li><span>•</span> Parte de un universo expansivo de Hensis.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="comic-chapters-section">
+            <h3 class="section-subtitle">Episodios Disponibles</h3>
+            <div class="chapters-grid">
+                <div class="chapter-wrapper">
+                    <div class="chapter-card-thumb" onclick="toggleCapitulo(1)">
+                        <div class="thumb-overlay">
+                            <span class="play-indicator">↷</span>
+                        </div>
+                        <img src="./public/escenario-1.png" alt="Capítulo 1 Thumbnail">
+                        <div class="thumb-tag">Capítulo 01</div>
+                    </div>
+                    <div id="cap-desc-1" class="chapter-dropdown-details">
+                        <h4>Capítulo 1: Saldo Actualizado</h4>
+                        <p>Zaya descubre que su saldo ha sido actualizado a NEGATIVO, quedando fuera del sistema. Pierde el acceso a comida, estudios y refugio, enfrentando por primera vez el vacío y la invisibilidad de ser una “olvidada” en Cárdena.</p>
+                        <a href="./CAPITULO 1/ESCENA 1/index.html" class="btn-leer-cap">Leer Capítulo
+                            <span>→</span></a>
+                    </div>
+                </div>
+
+                <div class="chapter-wrapper">
+                    <div class="chapter-card-thumb" onclick="toggleCapitulo(2)">
+                        <div class="thumb-overlay">
+                            <span class="play-indicator">↷</span>
+                        </div>
+                        <img src="./public/escenario-2.png" alt="Capítulo 2 Thumbnail">
+                        <div class="thumb-tag">Capítulo 02</div>
+                    </div>
+                    <div id="cap-desc-2" class="chapter-dropdown-details">
+                        <h4>Capítulo 2: La Grieta</h4>
+                        <p>Mientras busca sobrevivir, Zaya encuentra símbolos y mensajes ocultos que revelan que no está sola: existen grietas en el control del sistema.</p>
+                        <a href="./CAPITULO 2/ESCENA 1/index.html" class="btn-leer-cap">Leer Capítulo
+                            <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="comic-characters-section">
+            <div class="characters-layout-container">
+                <div class="characters-collage-grid" id="collagePersonajes">
+                    <div class="collage-item p-zaya" style="order: 1;"><img src="./public/zaya-pose.png" alt="Zaya"></div>
+                    <div class="collage-item p-mylo" style="order: 2;"><img src="./public/mylo-pose.png" alt="Mylo"></div>
+                    <div class="collage-item p-inara" style="order: 3;"><img src="./public/inara-pose.png" alt="Inara"></div>
+                    <div class="collage-item p-sistema" style="order: 4;"><img src="./public/octavio-pose.png" alt="Octavio">
+                    </div>
+                </div>
+                <div class="characters-info-side">
+                    <span class="section-mini-tag">EXPEDIENTES ARCHIVADOS</span>
+                    <h3 class="side-title">Conoce la historia de cada uno</h3>
+                    <p class="side-desc">Selecciona un perfil para decodificar sus motivaciones habilidades y secretos
+                        en el bajo mundo de Saldo Negativo.</p>
+                    <div class="character-buttons-links">
+                        <button class="btn-perfil-pj"
+                            onclick="abrirModalPj('Zaya', 'Es una joven catalogada sin valor oficial por el sistema. Posee una intuición brillante para la supervivencia urbana y se convertirá en la chispa imprevista de la revolución.')">Zaya</button>
+                        <button class="btn-perfil-pj"
+                            onclick="abrirModalPj('Mylo', 'Es un ex-operativo táctico reconvertido en contrabandista de hardware. Conoce los puntos ciegos de la infraestructura de la ciudad y protege al grupo.')">Mylo</button>
+                        <button class="btn-perfil-pj"
+                            onclick="abrirModalPj('Inara', 'Es una cripto-analista magistral. Capaz de alterar flujos de datos en tiempo real, es la mente fría que hackea el código de deshumanización masiva.')">Inara</button>
+                        <button class="btn-perfil-pj"
+                            onclick="abrirModalPj('Octavio', 'Es un ex-funcionario del sistema que se ha convertido en un informante clave. Conoce los secretos del gobierno y puede proporcionar información crucial para la causa.')">Octavio</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="revista-digital-banner">
+            <div class="revista-glass-card">
+                <div class="revista-badge">EXCLUSIVA</div>
+                <h4>Explora la Revista Digital de "Saldo Negativo"</h4>
+                <p>Sumérgete por completo en un entorno inmersivo. Encuentra análisis profundos de los personajes principales, modelados y escenarios 3D interactivos, y artículos de vanguardia sobre narrativas distópicas.</p>
+                <a href="https://indd.adobe.com/view/6a4489bb-5390-4763-804e-265a2f535dc0" target="_blank"
+                    class="btn-revista-link">Acceder a la Experiencia<span>↗</span></a>
+            </div>
+        </div>
+
+        <div class="comments-carousel-section">
+            <h3 class="section-subtitle-center">Lo que dice la comunidad</h3>
+            <div class="carousel-3d-scene">
+                <div class="carousel-3d-rotor">
+                    <div class="comment-card-3d" style="--item-index: 0;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">🤖</div>
+                            <div>
+                                <h5>@CyberReader_99</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"El sistema de decisiones en el capítulo 2 me voló la cabeza. Visualmente impecable."</p>
+                    </div>
+
+                    <div class="comment-card-3d" style="--item-index: 1;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">🧬</div>
+                            <div>
+                                <h5>Valeria_Art</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"La estética de Zaya y el diseño son increíbles. Esperando con ansias el capítulo 3."</p>
+                    </div>
+
+                    <div class="comment-card-3d" style="--item-index: 2;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">💾</div>
+                            <div>
+                                <h5>Kael_Cripto</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"Hensis logró que se sienta como una experiencia interactiva real, no solo un cómic plano."
+                        </p>
+                    </div>
+
+                    <div class="comment-card-3d" style="--item-index: 3;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">👾</div>
+                            <div>
+                                <h5>@NeonPulse</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"La ambientación distópica está súper lograda. El lore de Saldo Negativo es adictivo."</p>
+                    </div>
+
+                    <div class="comment-card-3d" style="--item-index: 4;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">🔥</div>
+                            <div>
+                                <h5>Sora_Chrono</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"Espectacular interfaz táctil y transiciones fluidas. ¡Hensis elevó el estándar!"</p>
+                    </div>
+
+                    <div class="comment-card-3d" style="--item-index: 5;">
+                        <div class="comment-user">
+                            <div class="avatar-placeholder">⚡</div>
+                            <div>
+                                <h5>@HackerVoid</h5>
+                                <div class="stars">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p>"La música y las interacciones te meten por completo dentro del cómic. 10/10."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modalPersonaje" class="modal-pj-overlay" onclick="cerrarModalPj(event)">
+            <div class="modal-pj-content">
+                <button class="modal-pj-close"
+                    onclick="document.getElementById('modalPersonaje').classList.remove('active')">&times;</button>
+                <h4 id="modalPjNombre">Nombre del Personaje</h4>
+                <div class="modal-pj-body">
+                    <p id="modalPjHistoria">Historia breve cargada dinámicamente...</p>
+                </div>
+            </div>
+        </div>
+        </section>
+
+        <footer class="footer-hensis">
+            <div class="footer-layout">
+                <div class="footer-col-logo">
+                    <img src="./public/logo - completo.png" alt="HENSIS Logo" class="footer-logo-img">
+                    <span class="footer-brand-name">HENSIS</span>
+                </div>
+                <div class="footer-col-central">
+                    <nav class="footer-nav-links">
+                        <a href="marca.html">Nuestra marca</a>
+                        <a href="quienes-somos.html">Quiénes somos</a>
+                        <a href="comic.html">Comic</a>
+                        <a href="tienda.html">Tienda</a>
+                    </nav>
+                    <hr class="footer-separador">
+                    <div class="footer-legal-links">
+                        <a href="#">Legal</a>
+                        <a href="#">Centro de seguridad y privacidad</a>
+                        <a href="#">Política de Privacidad</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">Información sobre los anuncios</a>
+                        <a href="#">Accesibilidad</a>
+                    </div>
+                </div>
+                <div class="footer-col-redes">
+                    <span class="titulo-redes">Redes</span>
+                    <div class="iconos-redes-vertical">
+                        <a href="#" class="link-icono-red"><img src="./public/gmail.png" alt="Contacto"></a>
+                        <a href="#" class="link-icono-red"><img src="./public/instagram.png" alt="Instagram"></a>
+                        <a href="#" class="link-icono-red"><img src="./public/facebook.png" alt="Facebook"></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div id="modalSugerencias" class="modal-overlay">
+            <div class="modal-content-glass">
+                <button class="modal-close-btn" id="btnCerrarModal">&times;</button>
+
+                <div class="modal-header">
+                    <span class="modal-tag">FEEDBACK DE LA COMUNIDAD</span>
+                    <h3>Déjanos tus Comentarios</h3>
+                    <p>Tu perspectiva nos ayuda a enriquecer nuestros universos narrativos.</p>
+                </div>
+
+                <form onsubmit="procesarEnvioSugerencia(event)" class="modal-form-comentarios" action="#" method="POST">
+                    <div class="form-group-modal">
+                        <label for="modal-nombre">Tu Nombre o Alias</label>
+                        <input type="text" id="modal-nombre" placeholder="Ej. Mateo Rendón" required>
+                    </div>
+
+                    <div class="form-group-modal">
+                        <label for="modal-email">Correo Electrónico</label>
+                        <input type="email" id="modal-email" placeholder="nombre@correo.com" required>
+                    </div>
+
+                    <div class="form-group-modal">
+                        <label for="modal-mensaje">Sugerencia o Comentario</label>
+                        <textarea id="modal-mensaje" rows="4"
+                            placeholder="¿Qué te gustaría ver en los próximos capítulos o servicios?..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar-modal">Enviar<span>→</span></button>
+                    <button class="modal-close-btn" onclick="cerrarModalSugerencias()">&times;</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="./javascript/comic.js"></script>
+        <script src="./javascript/navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+body {
+  display: flex;
+  justify-content: center;
+  background-color: #212529;
+}
+
+.contenedor {
+  width: 1000px;
+  height: 562px;
+  position: relative;
+  box-shadow: 0px 3px 35px 10px rgb(66, 0, 0);
+  border-radius: 20px;
+  margin-top: 65px;
+}
+
+#texto {
+  width: 50%;
+  position: absolute;
+  left: 502px;
+}
+
+
+img {
+  position: absolute;
+  border-radius: 20px;
+}
+
+#boton {
+  animation: 2s puntoAnim infinite;
+  transform-box: content-box;
+  transform-origin: 50% 50%;
+  cursor: pointer;
+  top: 260px;
+  left: 385px;
+}
+
+@keyframes puntoAnim {
+  0% {
+    opacity: 1;
+    scale: 1.2;
+  }
+
+
+  50% {
+    opacity: 0;
+    scale: 1;
+  }
+
+  100% {
+    opacity: 1;
+    scale: 1.2;
+  }
+}
+
+
+#grieta {
+  position: absolute;
+  top: 450px;
+  left: 160px;
+  cursor: pointer;
+  width: 55px;
+}
+
+#mancha {
+  position: absolute;
+  left: 755px;
+  top: 12px;
+  cursor: pointer;
+  width: 61px;
+}
+
+#boton1 {
+  animation: 2s puntoAnim infinite;
+  transform-box: content-box;
+  transform-origin: 50% 50%;
+  cursor: pointer;
+  width: 50px;
+  top: 490px;
+  left: 168px;
+  display: none;
+}
+
+#boton2 {
+  animation: 2s puntoAnim infinite;
+  transform-box: content-box;
+  transform-origin: 50% 50%;
+  cursor: pointer;
+  width: 50px;
+  top: 35px;
+  left: 777px;
+  display: none;
+}
+
+#btnSonido {
+  position: absolute;
+  width: 7%;
+  left: 100px;
+  top: 485px;
+  cursor: pointer;
+}
+
+#btnCasa {
+  position: absolute;
+  width: 7%;
+  left: 14px;
+  top: 485px;
+  cursor: pointer;
+}
+
+#chispas {
+  width: 90px;
+  height: 150px;
+  background-image: url(./public/Chispas.png);
+  position: absolute;
+  left: 870px;
+  top: 10px;
+  opacity: 70%;
+  cursor: pointer;
+}
+
+.chispas-momvimiento {
+  animation: 0.7s chispaAnim steps(6) infinite;
+
+}
+
+@keyframes chispaAnim {
+  100% {
+    background-position-x: -544px;
+  }
+}
+
+#zaya {
+  position: absolute;
+  width: 310px;
+  height: 545px;
+  top: 22px;
+  left: 333px;
+  cursor: pointer;
+}
+
+#burbuja {
+  position: absolute;
+  width: 30%;
+  top: 4rem;
+  left: 7rem;
+  display: none;
+}
+
+.burbujaAnim {
+  animation: burbujaAnim 0.5s linear;
+}
+
+@keyframes burbujaAnim {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+
+.btn-antes {
+  position: absolute;
+  width: 7%;
+  left: 830px;
+  top: 485px;
+}
+
+.btn-seguir {
+  position: absolute;
+  width: 7%;
+  left: 920px;
+  top: 485px;
+}

@@ -1,0 +1,431 @@
+body {
+    background: #0A0A0A;
+    background-attachment: fixed; 
+    min-height: 100vh;
+    padding-top: 30px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.comic-universe-section {
+    color: #ffffff;
+    padding: 30px ;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+}
+
+.comic-intro-container {
+    text-align: center;
+    margin-bottom: 80px;
+}
+.comic-badge-pulse {
+    background: rgba(230, 33, 33, 0.1);
+    color: #ff3333;
+    border: 1px solid rgba(230, 33, 33, 0.3);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.comic-main-title {
+    font-size: 54px;
+    font-weight: 900;
+    margin: 60px 0px 65px 20px;
+    letter-spacing: -1px;
+    background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.comic-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+.pillar-card {
+    background: rgba(20, 20, 20, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 30px;
+    border-radius: 16px;
+    text-align: left;
+    transition: transform 0.3s;
+}
+.pillar-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(230, 33, 33, 0.2);
+}
+.pillar-card h3 {
+    font-size: 20px;
+    color: #ffffff;
+    margin: 15px 0 10px 0;
+}
+.pillar-card p {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+.pillar-card.high-impact {
+    background: linear-gradient(145deg, rgba(30, 10, 10, 0.4), rgba(15, 15, 15, 0.6));
+    border: 1px solid rgba(230, 33, 33, 0.2);
+}
+.diferenciadores-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.diferenciadores-list li {
+    font-size: 13px;
+    color: #e4e4e7;
+}
+.diferenciadores-list li span {
+    color: #e62121;
+    margin-right: 5px;
+}
+
+.comic-chapters-section {
+    margin-bottom: 90px;
+}
+.section-subtitle {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+.chapters-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.chapter-wrapper {
+    background: #141414;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.chapter-card-thumb {
+    position: relative;
+    height: 150px;
+    cursor: pointer;
+}
+.chapter-card-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+.chapter-card-thumb:hover img {
+    transform: scale(1.03);
+}
+.thumb-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.2) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+.play-indicator {
+    font-size: 24px;
+    background: #e62121;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 15px #e62121;
+}
+.thumb-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #000;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 4px;
+    z-index: 3;
+}
+
+.chapter-dropdown-details {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 30px;
+    background: #111111;
+    transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.4s;
+}
+.chapter-dropdown-details.open {
+    max-height: 250px;
+    padding: 25px 30px;
+    border-top: 1px solid rgba(230, 33, 33, 0.2);
+}
+.chapter-dropdown-details h4 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #ffffff;
+}
+.chapter-dropdown-details p {
+    color: #a1a1aa;
+    font-size: 13px;
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+.btn-leer-cap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #e62121;
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+.btn-leer-cap:hover { background: #ff3333; }
+
+.comic-characters-section {
+    margin-bottom: 90px;
+}
+.characters-layout-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+.characters-collage-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    position: relative;
+}
+.collage-item {
+    border-radius: 16px;
+    overflow: hidden;
+    height: 180px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+.collage-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.characters-info-side {
+    text-align: left;
+}
+.section-mini-tag {
+    color: #e62121;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.side-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 10px 0 20px 0;
+}
+.side-desc {
+    color: #a1a1aa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.character-buttons-links {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+.btn-perfil-pj {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.btn-perfil-pj:hover {
+    background: #e62121;
+    border-color: #e62121;
+    box-shadow: 0 0 15px rgba(230, 33, 33, 0.4);
+}
+.revista-digital-banner {
+    margin-bottom: 90px;
+}
+.revista-glass-card {
+    background: linear-gradient(135deg, rgba(20, 20, 20, 0.8), rgba(10, 10, 10, 0.9));
+    border: 1px solid rgba(230, 33, 33, 0.25);
+    border-radius: 24px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    position: relative;
+}
+.revista-badge {
+    background: #ff3333;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 900;
+    padding: 4px 12px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+.revista-glass-card h4 {
+    font-size: 28px;
+    margin: 0 0 15px 0;
+}
+.revista-glass-card p {
+    color: #a1a1aa;
+    font-size: 14px;
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+.btn-revista-link {
+    display: inline-block;
+    background: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 14px 32px;
+    border-radius: 12px;
+    transition: all 0.3s;
+}
+.btn-revista-link:hover {
+    background: #e62121;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(230, 33, 33, 0.5);
+}
+
+.modal-pj-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(114, 114, 114, 0.8);
+    color: #fff;
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+.modal-pj-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+.modal-pj-content {
+    background: #141414;
+    border: 1px solid rgba(230, 33, 33, 0.4);
+    padding: 35px;
+    border-radius: 20px;
+    max-width: 420px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+}
+.modal-pj-content h4 {
+    margin: 0 0 15px 0;
+    font-size: 24px;
+    color: #fff;
+    border-bottom: 2px solid #e62121;
+    padding-bottom: 8px;
+    display: inline-block;
+}
+.modal-pj-history {
+    color: #d4d4d8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.modal-pj-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    color: #a1a1aa;
+    font-size: 28px;
+    cursor: pointer;
+}
+.modal-pj-close:hover { color: #e62121; }
+
+.carousel-3d-scene {
+    width: 100%;
+    height: 320px;
+    perspective: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    clear: both;
+}
+
+.carousel-3d-rotor {
+    width: 300px;
+    height: 200px;
+    position: relative;
+    transform-style: preserve-3d;
+    transform: rotateX(-6deg) rotateY(0deg); 
+    animation: giroCircularInfinito 30s linear infinite;
+}
+
+.comment-card-3d {
+    position: absolute;
+    width: 300px;
+    height: auto;
+    background: #0A0A0A;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    backface-visibility: hidden;
+    transform: rotateY(calc(var(--item-index) * 60deg)) translateZ(320px);
+}
+
+.comment-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.avatar-placeholder {
+    width: 36px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.comment-user h5 { margin: 0; font-size: 13px; color: #fff; }
+.stars { font-size: 10px; color: #ffcc00; margin-top: 2px; }
+.comment-card-3d p { color: #a1a1aa; font-size: 12.5px; line-height: 1.5; margin: 0; }
+.carousel-3d-scene:hover .carousel-3d-rotor {
+    animation-play-state: paused;
+    cursor: grab;
+}
+
+@keyframes giroCircularInfinito {
+    from {
+        transform: rotateX(-6deg) rotateY(0deg);
+    }
+    to {
+        transform: rotateX(-6deg) rotateY(-360deg); 
+    }
+}

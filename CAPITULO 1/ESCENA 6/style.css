@@ -1,0 +1,174 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #212529;
+}
+
+.contenedor {
+    width: 1000px;
+    height: 562px;
+    position: relative;
+    box-shadow: 0px 3px 35px 10px  rgb(66, 0, 0);
+    border-radius: 20px;
+    margin-top: 65px;
+}
+
+img {
+    position: absolute;
+    border-radius: 20px;
+}
+
+#carteles {
+    position: absolute;
+    width: 80%;
+    top: 107px;
+    left: 184px;
+    cursor: pointer;
+}
+
+#zaya2 {
+    position: absolute;
+    width: 190px;
+    top: 260px;
+    left: 350px;
+}
+
+#silueta {
+    position: absolute;
+    width: 65px;
+    top: 355px;
+    left: 25px;
+    cursor: pointer;
+}
+
+#boton {
+    animation: 2s puntoAnim infinite;
+    transform-box: content-box;
+    transform-origin: 50% 50%;
+    cursor: pointer;
+    width: 115px;
+    top: 340px;
+    left: 388px;
+}
+
+#boton1 {
+    animation: 2s puntoAnim infinite;
+    transform-box: content-box;
+    transform-origin: 50% 50%;
+    cursor: pointer;
+    width: 50px;
+    top: 375px;
+    left: 45px;
+    display: none;
+}
+
+#boton2 {
+    animation: 2s puntoAnim infinite;
+    transform-box: content-box;
+    transform-origin: 50% 50%;
+    cursor: pointer;
+    width: 50px;
+    top: 205px;
+    left: 400px;
+    display: none;
+}
+
+#burbuja {
+  position: absolute;
+  width: 23%;
+  top: 15rem;
+  left: 30rem;
+  display: none;
+}
+
+.burbujaAnim {
+  animation: burbujaAnim 0.5s linear;
+}
+
+@keyframes burbujaAnim {
+  0% {
+    opacity: 0;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+#texto {
+  width: 50%;
+  position: absolute;
+  left: 502px;
+}
+
+
+
+#cucaracha {
+    position: absolute;
+    top: 547px;
+    left: 0;
+    cursor: pointer;
+}
+
+.cuca-movimiento {
+    animation: 20s cucaAnim linear;
+}
+
+@keyframes cucaAnim {
+    100% {
+        left: 1000px;
+    }
+}
+
+@keyframes puntoAnim {
+    0% {
+        opacity: 1;
+        scale: 1.2;
+    }
+
+
+    50% {
+        opacity: 0;
+        scale: 1;
+    }
+
+    100% {
+        opacity: 1;
+        scale: 1.2;
+    }
+}
+
+.btn-antes {
+    position: absolute;
+    width: 7%;
+    left: 830px;
+    top: 485px;
+}
+
+.btn-seguir {
+    position: absolute;
+    width: 7%;
+    left: 920px;
+    top: 485px;
+}
+
+#btnSonido {
+  position: absolute;
+  width: 7%;
+  left: 100px;
+  top: 485px;
+  cursor: pointer;
+}
+
+#btnCasa {
+    position: absolute;
+    width: 7%;
+    left: 14px;
+    top: 485px;
+    cursor: pointer;
+}
+

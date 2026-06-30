@@ -1,0 +1,490 @@
+body {
+    background: linear-gradient(180deg, #afafaf 15%, #bbbbbb 20%, rgba(255, 255, 255, 0.815) 100%);
+    background-attachment: fixed; 
+    min-height: 100vh;
+    padding-top: 30px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hensis-wow-header-container {
+    height: 30vh;
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: transparent;
+}
+
+.hensis-text-glow-animated {
+    font-size: 90px; 
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0;
+    line-height: 1;
+    background: linear-gradient(
+        90deg, 
+        #ffffff 0%, 
+        #ff3333 25%, 
+        #e62121 50%, 
+        #ff3333 75%, 
+        #ffffff 100%
+    );
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: brilloLiquidoRojo 4s linear infinite;
+    filter: drop-shadow(0 0 15px rgba(230, 33, 33, 0.3));
+}
+
+.linea-energia-pulsante {
+    width: 120px;
+    height: 3px;
+    background: #e62121;
+    margin: 18px 0;
+    border-radius: 2px;
+    position: relative;
+    box-shadow: 0 0 8px #e62121;
+    animation: pulsoLineaEnergia 2s infinite ease-in-out;
+}
+
+.hensis-subtexto-breathe {
+    font-size: 16px;
+    color: #a1a1aa;
+    letter-spacing: 1px;
+    margin: 0;
+    font-weight: 400;
+    animation: respiracionSubtexto 3s infinite ease-in-out;
+}
+
+@keyframes brilloLiquidoRojo {
+    0% {
+        background-position: 0% center;
+    }
+    100% {
+        background-position: 200% center;
+    }
+}
+
+@keyframes pulsoLineaEnergia {
+    0% {
+        width: 100px;
+        box-shadow: 0 0 6px rgba(230, 33, 33, 0.6);
+        background-color: #e62121;
+    }
+    50% {
+        width: 90px;
+        box-shadow: 0 0 20px rgba(255, 51, 51, 1), 0 0 30px rgba(230, 33, 33, 0.4);
+        background-color: #ff3333;
+    }
+    100% {
+        width: 100px;
+        box-shadow: 0 0 6px rgba(230, 33, 33, 0.6);
+        background-color: #e62121;
+    }
+}
+
+@keyframes respiracionSubtexto {
+    0% {
+        color: #4b4b4b;
+        text-shadow: 0 0 0px rgba(255, 255, 255, 0);
+    }
+    50% {
+        color: #af0808;
+        text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    }
+    100% {
+        color: #4e4e4e;
+        text-shadow: 0 0 0px rgba(255, 255, 255, 0);
+    }
+}
+
+.marca-hero-content h1 {
+    font-size: clamp(45px, 6vw, 80px);
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -1px;
+}
+
+.marca-tagline {
+    font-size: clamp(16px, 2vw, 24px);
+    color: #8c8c8c;
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+.marca-introduccion {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.marca-introduccion h2 {
+    color: #ffffffa4;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.marca-introduccion p {
+    color: #3f3f3f;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.marca-identidad-seccion {
+    width: 100%;
+    background-color: #050707;
+    padding: 100px 20px;
+}
+
+.identidad-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.identidad-container h3 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.identidad-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.id-card {
+    background-color: #0c1111;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-radius: 20px;
+    padding: 30px;
+    transition: transform 0.3s ease;
+}
+
+.id-card:hover {
+    transform: translateY(-5px);
+}
+
+.id-card h4 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.id-preview-box {
+    width: 100%;
+    height: 140px;
+    background-color: #050707;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.id-preview-box img {
+    max-height: 100%;
+    width: auto;
+}
+
+.preview-fonts {
+    flex-direction: column;
+    gap: 10px;
+}
+
+.font-bold { font-family: sans-serif; font-weight: bold; color: #ffffff; font-size: 16px; }
+.font-light { font-family: sans-serif; font-weight: 300; color: #8c8c8c; font-size: 14px; }
+.preview-colors { gap: 15px; }
+.color-dot { width: 35px; height: 35px; border-radius: 50%; }
+.color-dot.coral { background-color: #192324; }
+.color-dot.teal { background-color: #4E1816; }
+.color-dot.dark { background-color: #2B1615;}
+.id-card p { color: #8c8c8c; font-size: 13px; line-height: 1.6; }
+.btn-container-center { display: flex; justify-content: center; }
+
+.btn-descarga-pdf {
+    background-color: transparent;
+    color: #c40000;
+    border: 1px solid #b90000;
+    padding: 14px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-descarga-pdf:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.062);
+}
+
+.marca-bento-operativo {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+.bento-layout-dinamico {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 24px;
+}
+
+.bento-tile {
+    background-color: #090c0c; 
+    border-radius: 24px;
+    padding: 35px;
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: all 0.4s ease;
+}
+
+.bento-tile:hover {
+    border-color: rgba(230, 33, 33, 0.2);
+    transform: translateY(-3px);
+}
+
+.tag-rojo {
+    color: #e62121 !important;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.bento-tile h3 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+}
+
+.tabla-tarifas-digitales {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.tarifa-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    background-color: rgba(255, 255, 255, 0.01);
+    border-left: 3px solid #e62121;
+    border-radius: 4px 12px 12px 4px;
+    transition: background 0.3s ease;
+}
+
+.tarifa-row:hover {
+    background-color: rgba(230, 33, 33, 0.05);
+}
+
+.tarifa-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    max-width: 65%;
+}
+
+.codigo-ref {
+    font-size: 9px;
+    color: #e62121;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.servicio-nombre {
+    color: #e2e8f0 !important;
+    font-size: 12px !important;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.tarifa-precios {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.precio-cop {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.precio-usd {
+    color: #71717a;
+    font-size: 11px;
+}
+
+.btn-bento-action-rojo {
+    background-color: #e62121;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 16px 20px;
+    border-radius: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn-bento-action-rojo:hover {
+    background-color: #ff3333;
+    box-shadow: 0 5px 20px rgba(230, 33, 33, 0.3);
+}
+
+.marketing-intro-text {
+    color: #a1a1aa;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.marketing-metas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.meta-indicador {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    background-color: rgba(230, 33, 33, 0.1);
+    border: 1px solid rgba(230, 33, 33, 0.2);
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.meta-desc h6 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.meta-desc p {
+    color: #71717a;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.marketing-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.m-tag {
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #a1a1aa;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.pulse-glow-card {
+    background: linear-gradient(135deg, #140808 0%, #090c0c 100%) !important;
+    border: 1px solid rgba(230, 33, 33, 0.15) !important;
+    animation: pulsoNeonRojo 3s infinite ease-in-out;
+}
+
+@keyframes pulsoNeonRojo {
+    0% {
+        border-color: rgba(230, 33, 33, 0.15);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 10px rgba(230, 33, 33, 0.02);
+    }
+    50% {
+        border-color: rgba(230, 33, 33, 0.5);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6), 0 0 25px rgba(230, 33, 33, 0.25);
+    }
+    100% {
+        border-color: rgba(230, 33, 33, 0.15);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 10px rgba(230, 33, 33, 0.02);
+    }
+}
+
+.bento-vision-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    justify-content: space-between;
+}
+
+.tag-alerta {
+    color: #e62121 !important;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.destaque-vision {
+    color: #d4d4d8 !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 25px;
+}
+
+.btn-vision-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(230, 33, 33, 0.08);
+    color: #ff4d4d;
+    border: 1px solid rgba(230, 33, 33, 0.2);
+    padding: 14px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.btn-vision-cta span {
+    transition: transform 0.3s ease;
+}
+
+.btn-vision-cta:hover {
+    background-color: #e62121;
+    color: #ffffff;
+    border-color: #e62121;
+}
+
+.btn-vision-cta:hover span {
+    transform: translateX(4px);
+}
+

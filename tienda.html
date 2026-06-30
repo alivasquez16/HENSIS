@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="./styles/navbar.css">
+    <link rel="stylesheet" href="./styles/tienda.css">
+    <link rel="stylesheet" href="./styles/footer.css">
+
+    <header class="header-contenedor">
+        <nav class="navbar-capsula">
+            <div class="logo-circular">
+                <a href="index.html">
+                    <img src="./public/Buho-logo.png" alt="Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="nosotros.html">Quiénes Somos</a></li>
+                <li><a href="marca.html">Nuestra Marca</a></li>
+                <li><a href="comic.html">Comic</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                
+            </ul>
+            <div class="nav-actions">
+                <button id="btn-sugerencias" class="btn-accion btn-blanco"
+                    onclick="abrirModalSugerencias(event)">Sugerencias</button>
+            </div>
+        </nav>
+    </header>
+</head>
+
+<body>
+    <section class="hero-shop">
+        <div class="hero-content">
+            <span class="hero-tag">CONTRABANDO DISPONIBLES PRONTO</span>
+            <h1 class="hero-title">Equipamiento de Cifrado Urbano</h1>
+            <p class="hero-desc">Consigue las piezas físicas oficiales de "Saldo Negativo". Diseños técnicos de alta fidelidad, construidos con materiales premium para evadir el rastreo del sistema corporativo.</p>
+            <a href="#categoria-ropa" class="btn-premium">Acceder al Catálogo</a>
+        </div>
+        <div class="hero-visual">
+            <div class="fluid-bg"></div>
+            <div class="mockup-main">
+                <div class="item-placeholder">DROP ACTUAL:<br>COLECCIÓN HENSIS</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-item">
+            <div class="trust-icon">✓</div>
+            <div class="trust-text">
+                <h4>ENVÍO ENCRIPTADO</h4>
+                <p>Despachos directos a nivel nacional</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon">⚡</div>
+            <div class="trust-text">
+                <h4>TRANSACCIÓN SEGURA</h4>
+                <p>Cifrado libre de rastreos</p>
+            </div>
+        </div>
+        <div class="trust-item">
+            <div class="trust-icon">✦</div>
+            <div class="trust-text">
+                <h4>UNIDADES LIMITADAS</h4>
+                <p>Lotes seriados e irrepetibles</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="section-title">
+            <h2>Categorías de Acceso</h2>
+        </div>
+        <div class="categories-grid">
+            <a href="#categoria-ropa" class="category-btn">
+                <div class="category-circle">🧥</div>
+                <h3>HARDWARE</h3>
+                <p>Buzos y Camisetas</p>
+            </a>
+            <a href="#categoria-coleccionables" class="category-btn">
+                <div class="category-circle">🎴</div>
+                <h3>COLECCIÓN</h3>
+                <p>Identificadores Físicos</p>
+            </a>
+            <a href="#categoria-software" class="category-btn">
+                <div class="category-circle">🎵</div>
+                <h3>SOFTWARE</h3>
+                <p>Banda Sonora y Media</p>
+            </a>
+            <a href="#categoria-pases" class="category-btn">
+                <div class="category-circle">📖</div>
+                <h3>ARCHIVOS</h3>
+                <p>Artbooks y Pases</p>
+            </a>
+        </div>
+    </section>
+
+    <section id="categoria-ropa" class="catalog-block">
+        <div class="section-title">
+            <h2>Suministros: Hardware Textil</h2>
+        </div>
+        <div class="products-grid">
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Buzo negro con estampado de búho</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #B-01</span>
+                        <span class="price">34.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Buzo Premium "Hensis Owl"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Algodón de
+                        alto gramaje con el emblema del búho en serigrafía táctil de alta resistencia.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Camisa blanca con estampado de alas</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #C-02</span>
+                        <span class="price">34.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Camisa Oversize "Hensis Wings"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Corte urbano
+                        relajado en color blanco puro con gráficos vectoriales de alas en el reverso.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Camisa blanca con estampado</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #C-03</span>
+                        <span class="price">34.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Camisa "Saldo Negativo Graphic"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Estampado
+                        técnico premium con paneles tipográficos inspirados en la narrativa del cómic.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categoria-coleccionables" class="catalog-block">
+        <div class="section-title">
+            <h2>Suministros: Objetos de Colección</h2>
+        </div>
+        <div class="products-grid">
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Gorra negra con estampado del logo de Hensis</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #G-04</span>
+                        <span class="price">34.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Snapback Oficial "Hensis Logo"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Visera plana
+                        estructurada con bordado texturizado del logotipo clásico de la resistencia.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Mochila negra con estampado Hensis</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #M-05</span>
+                        <span class="price">44.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Mochila Urbana de Resistencia</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Compartimentos
+                        blindados para hardware con costuras reforzadas y herrajes mate de alta fidelidad.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Pin Metálico Esmaltado Escuadrón</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #P-06</span>
+                        <span class="price">15.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Badge Metálico "Saldo Negativo"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Pin de
+                        aleación de zinc esmaltado al horno con acabado en cromo oscuro para chaquetas.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categoria-software" class="catalog-block">
+        <div class="section-title">
+            <h2>Suministros: Frecuencias & Software</h2>
+        </div>
+        <div class="products-grid">
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Soundtrack Oficial - Saldo Negativo (WAV/MP3)</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #ST-01</span>
+                        <span class="price">20.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Banda Sonora Original "Matriz Urbana"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Compilación de
+                        tracks electrónicos e industriales que componen la atmósfera sonora del universo.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Pack de Fondos de Pantalla Ultra 4K</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #WP-02</span>
+                        <span class="price">10.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Cyber-Assets Wallpapers Pack</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Colección de
+                        ilustraciones exclusivas de alta resolución optimizadas para escritorios y dispositivos móviles.
+                    </p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="categoria-pases" class="catalog-block">
+        <div class="section-title">
+            <h2>Suministros: Documentos de Acceso</h2>
+        </div>
+        <div class="products-grid">
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"></div>
+                    <div class="item-placeholder">Pase de Acceso Total - Capítulos Digitales</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #PV-01</span>
+                        <span class="price">50.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Pase de Temporada "Saldo Negativo"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Llave digital
+                        encriptada para desbloquear todos los capítulos del cómic de forma anticipada.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+
+            <div class="product-ui-card">
+                <div class="product-display">
+                    <div class="ui-corner-lines"><img src="" alt=""></div>
+                    <div class="item-placeholder">Artbook Digital Comentarios del Autor PDF</div>
+                </div>
+                <div class="product-info">
+                    <div class="product-meta">
+                        <span class="sku">LOG_ID: #AB-02</span>
+                        <span class="price">25.000 COP</span>
+                    </div>
+                    <h3 class="product-title">Artbook Digital "Detrás de la Red"</h3>
+                    <p style="color: #9ca3af; font-size: 0.85rem; margin-bottom: 20px; line-height: 1.4;">Bocetos iniciales, diseños de personajes inéditos y anotaciones exclusivas del creador de la saga.</p>
+                    <div class="btn-status-disabled">PRONTO DISPONIBLE</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <footer class="footer-hensis">
+        <div class="footer-layout">
+            <div class="footer-col-logo">
+                <img src="./public/logo - completo.png" alt="HENSIS Logo" class="footer-logo-img">
+                <span class="footer-brand-name">HENSIS</span>
+            </div>
+            <div class="footer-col-central">
+                <nav class="footer-nav-links">
+                    <a href="marca.html">Nuestra marca</a>
+                    <a href="quienes-somos.html">Quiénes somos</a>
+                    <a href="comic.html">Comic</a>
+                    <a href="tienda.html">Tienda</a>
+                </nav>
+                <hr class="footer-separador">
+                <div class="footer-legal-links">
+                    <a href="#">Legal</a>
+                    <a href="#">Centro de seguridad y privacidad</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Información sobre los anuncios</a>
+                    <a href="#">Accesibilidad</a>
+                </div>
+            </div>
+            <div class="footer-col-redes">
+                <span class="titulo-redes">Redes</span>
+                <div class="iconos-redes-vertical">
+                    <a href="#" class="link-icono-red"><img src="./public/gmail.png" alt="Contacto"></a>
+                    <a href="#" class="link-icono-red"><img src="./public/instagram.png" alt="Instagram"></a>
+                    <a href="#" class="link-icono-red"><img src="./public/facebook.png" alt="Facebook"></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div id="modalSugerencias" class="modal-overlay">
+        <div class="modal-content-glass">
+            <button class="modal-close-btn" id="btnCerrarModal">&times;</button>
+
+            <div class="modal-header">
+                <span class="modal-tag">FEEDBACK DE LA COMUNIDAD</span>
+                <h3>Déjanos tus Comentarios</h3>
+                <p>Tu perspectiva nos ayuda a enriquecer nuestros universos narrativos.</p>
+            </div>
+
+            <form onsubmit="procesarEnvioSugerencia(event)" class="modal-form-comentarios" action="#" method="POST">
+                <div class="form-group-modal">
+                    <label for="modal-nombre">Tu Nombre o Alias</label>
+                    <input type="text" id="modal-nombre" placeholder="Ej. Mateo Rendón" required>
+                </div>
+
+                <div class="form-group-modal">
+                    <label for="modal-email">Correo Electrónico</label>
+                    <input type="email" id="modal-email" placeholder="nombre@correo.com" required>
+                </div>
+
+                <div class="form-group-modal">
+                    <label for="modal-mensaje">Sugerencia o Comentario</label>
+                    <textarea id="modal-mensaje" rows="4"
+                        placeholder="¿Qué te gustaría ver en los próximos capítulos o servicios?..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar-modal">Enviar<span>→</span></button>
+                <button class="modal-close-btn" onclick="cerrarModalSugerencias()">&times;</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="./javascript/navbar.js"></script>
+</body>
+</html>

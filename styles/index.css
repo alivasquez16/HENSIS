@@ -1,0 +1,298 @@
+body {
+    background: linear-gradient(180deg, #0b3c3c 15%, #bbbbbb 80%, #ffffff 100%);
+    background-attachment: fixed; 
+    min-height: 100vh;
+    padding-top: 30px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carrusel-contenedor {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 0;
+    overflow: hidden;
+}
+
+.carrusel-escenario {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 1000px;
+    height: 450px; 
+}
+
+.tarjeta-carrusel {
+    position: absolute;
+    border-radius: 24px; 
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4); 
+    transition: all 0.5s ease-in-out; 
+    background: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tarjeta-video {
+    width: 420px;
+    height: 280px;
+    z-index: 10;
+    background-color: #161616; 
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 
+                0 0 40px rgba(20, 184, 166, 0.2);
+    position: relative;
+}
+
+.tarjeta-video video {
+    width: 100%;
+    height: 100%;; 
+}
+
+.personaje {
+    width: 230px;
+    height: 360px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.personaje img {
+    width: 88%;
+    height: 95%;
+    align-self: center;
+    filter:grayscale(1);
+    transition: filter 0.4s ease-in-out, transform 0.4s ease-in-out;
+}
+
+.info-personaje {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px 15px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0) 100%);
+    text-align: center;
+}
+
+.info-personaje h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.p1 {
+    transform: translateX(-340px) scale(0.75) rotateY(25deg);
+    z-index: 2;
+    opacity: 0.5; 
+}
+
+.p2 {
+    transform: translateX(-200px) scale(0.88) rotateY(15deg);
+    z-index: 5;
+    opacity: 0.8;
+}
+
+.p3 {
+    transform: translateX(200px) scale(0.88) rotateY(-15deg);
+    z-index: 5;
+    opacity: 0.8;
+}
+
+.p4 {
+    transform: translateX(340px) scale(0.75) rotateY(-25deg);
+    z-index: 2;
+    opacity: 0.5;
+}
+
+.personaje:hover {
+    opacity: 1;
+    z-index: 12 !important;
+    box-shadow: 0 20px 40px rgba(20, 184, 166, 0.4); 
+}
+
+.personaje:hover img {
+    filter: grayscale(0%) !important; 
+    transform: scale(1.05); 
+}
+
+.boton-play-overlay {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Centrado absoluto perfecto */
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 12;
+    width: 90px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.boton-play-overlay img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    position: relative;
+    z-index: 14;
+}
+
+.boton-play-overlay::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(255, 255, 255, 0.6); 
+    border-radius: 50%;
+    z-index: 11;
+    animation: pulsoRadar 2s infinite ease-out;
+    pointer-events: none;
+}
+
+.boton-play-overlay:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
+.tarjeta-video.reproduciendo .boton-play-overlay {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@keyframes pulsoRadar {
+    0% {
+        transform: scale(0.5);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1); 
+        opacity: 0; 
+    }
+}
+
+.sinopsis-home {
+    width: 100%;
+    max-width: 800px; 
+    padding: 80px 20px;
+    margin: 0 auto; 
+    display: flex;
+    justify-content: center;
+}
+
+.sinopsis-contenedor {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;     
+    gap: 40px;
+}
+
+.sinopsis-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    max-width: 650px;   
+}
+
+.sinopsis-texto h2 {
+    color: #d6d6d6;
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.etiqueta-interactivo {
+    color: #be0000; 
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-top: -120px;
+}
+
+.sinopsis-descripcion {
+    color: #3f3f3f;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.btn-comenzar-lectura {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #e62121; 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(230, 33, 33, 0.2);
+}
+
+.btn-comenzar-lectura:hover {
+    background-color: #ff3333;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(230, 33, 33, 0.3);
+}
+
+.sinopsis-imagen {
+    width: 100%;
+    max-width: 600px; 
+}
+
+.sinopsis-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.marca-origen-seccion {
+    width: 100%;
+    max-width: 1100px;
+    padding: 100px 20px;
+    margin-top: -80px;
+}
+
+.marca-origen-contenedor {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr; 
+    gap: 60px;
+    align-items: center;
+}
+
+.marca-origen-texto h2 {
+    color: #d6d6d6;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    letter-spacing: -0.5px;
+}
+
+.marca-origen-texto p {
+    color: #3f3f3f;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 550px;
+}
+
+.marca-origen-logo img {
+    width: 100%;
+    max-width: 380px; /* Controla el tamaño máximo del búho con el libro */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3)); 
+}
